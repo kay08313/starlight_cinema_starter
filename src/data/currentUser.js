@@ -1,5 +1,5 @@
 export const currentUser = {
   id: 7,
-  fullName: 'Aisha Rahman',
+  name: 'Aisha Rahman',
   role: 'Gold Member',
 }
